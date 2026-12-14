@@ -6,6 +6,12 @@
   <samp>Nº 1854 &nbsp; · &nbsp; NIGHT EXPRESS &nbsp; · &nbsp; I → YOU &nbsp; · &nbsp; ONE WAY</samp>
 </p>
 
+<p align="center">
+  <strong><a href="https://www.bilibili.com/video/BV1NrCQzEEhy/">Watch on Bilibili</a></strong>
+  &nbsp; · &nbsp;
+  <strong><a href="https://www.youtube.com/watch?v=JWglPQm44Z8">Watch on YouTube</a></strong>
+</p>
+
 A red envelope slips from the White Dragon’s hand. Inside is a one-way ticket from **I** to **YOU**. By the time the train reaches the sea, three paper boats are trying to finish the same sentence.
 
 _Unsent_ is an animated music video for **Sleepwalker** by akiaura, LONOWN and STM. The history of machine learning runs through the scenery. A ticket punch does Boolean arithmetic. A bridge carries the attention weights of a small language model trained on lyric fragments and invented continuations. Each time the voice catches, the type catches with it.
@@ -79,3 +85,11 @@ _Unsent_ © 2026 [romeoahmed](https://github.com/romeoahmed)
 The White Dragon was redrawn, recoloured and animated from [lmy414’s reference sheets](https://github.com/lmy414/ai-chan-sheets/blob/4a294d719f95c16ddb17a86fc8ec89d861864890/README.en.md#credits-and-license). Their additions are shared under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). ZipZipPipe retains the rights to the original character design.
 
 Neither licence grants rights to the underlying character or to the music, recording or lyrics of _Sleepwalker_. This includes lyrics used in the film, subtitles and training examples.
+
+---
+
+<p align="center">
+  We called the repository <code>unsend</code>.<br>
+  We called the film <em>Unsent</em>.<br>
+  Somewhere between <samp>I</samp> and <samp>YOU</samp>, we finally pressed <kbd>Send</kbd>.
+</p>
