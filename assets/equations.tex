@@ -1,0 +1,22 @@
+\documentclass[border=1pt,multi=impression]{standalone}
+\usepackage{amsmath,unicode-math}
+\setmainfont{NewCM10-Book.otf}
+\setmathfont{NewCMMath-Book.otf}
+% One tight vector page per impression, in the order of the Equation enumeration.
+\newenvironment{impression}{\LARGE$\displaystyle}{$}
+\begin{document}
+\begin{impression} x\wedge y=xy \end{impression}
+\begin{impression} \mathbf{1}\bigl[x_1+x_2+x_3\geq 2\bigr] \end{impression}
+\begin{impression} w^\top x+b=0 \end{impression}
+\begin{impression} x_1\oplus x_2 \end{impression}
+\begin{impression} h=\lvert x_1-x_2\rvert \end{impression}
+\begin{impression} \frac{\partial L}{\partial w}=\frac{\partial L}{\partial h}\frac{\partial h}{\partial w} \end{impression}
+\begin{impression} \theta\gets\theta-\eta\,\nabla_\theta L \end{impression}
+\begin{impression} e_i=E[t_i] \end{impression}
+\begin{impression} x_i=e_i+p_i \end{impression}
+\begin{impression} \frac{q_i^\top k_j}{\sqrt{d_k}} \end{impression}
+\begin{impression} z_i=\sum_{j\le i}\alpha_{ij}\,v_j \end{impression}
+\begin{impression} p(t_{i+1}\mid t_1,\dots,t_i) \end{impression}
+\begin{impression} p_j=\frac{\exp(z_j)}{\sum_k\exp(z_k)} \end{impression}
+\begin{impression} p(B\succ A)=\sigma(r_B-r_A) \end{impression}
+\end{document}

@@ -1,0 +1,7 @@
+/build/
+/film/*.mp4
+/film/*.png
+!/film/cover-16x9.png
+.DS_Store
+__pycache__/
+.ruff_cache/

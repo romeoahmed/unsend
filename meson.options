@@ -1,0 +1,13 @@
+option(
+    'music',
+    type: 'string',
+    description: 'Absolute path to the original Sleepwalker ALAC file. Omit for stills and tests.',
+)
+option(
+    'workers',
+    type: 'integer',
+    value: 6,
+    min: 1,
+    max: 12,
+    description: 'Parallel camera workers',
+)
